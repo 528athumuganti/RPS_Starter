@@ -119,3 +119,23 @@ body {
   font-size: 0.85rem;
   color: #5b6478;
 }
+
+
+/* CHANGES */
+
+.game-started {
+    background-image: url('wormBackground.png');
+    background-image: cover;
+    color: #E9B51C;
+    font-family: Georgia, serif;
+}
+
+.game-started h1 {
+    color: #E9B51C;
+}
+
+.game-started button {
+    background-color: #59431D;
+    color: white;
+    border: 3px solid #E9B51C;
+}

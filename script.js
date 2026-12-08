@@ -15,6 +15,8 @@ let computerWins = 0;
 // fucntion that plays the game 
 function playRound(playerChoice) {
 
+    document.body.classList.toggle("game-started");
+
     console.log("Player picked: " + playerChoice);
     // GET THE COMPUTERS CHOICE 
     
@@ -23,20 +25,30 @@ function playRound(playerChoice) {
     let computerChoice;
 
     if (randomNumber === 0){
-        computerChoice = "rock";
+        computerChoice = "Beadbadoobee";
     } else if (randomNumber === 1) {
-        computerChoice = "paper";
+        computerChoice = "Clairo";
     } else {
-        computerChoice = "scissors";
+        computerChoice = "Pink";
     }
 
     console.log("Computers choice: " + computerChoice);
 
     // SHOW CHOICES AS IMAGES ON SCREEN
 
-    document.getElementById("playerImg").src = "images/" + playerChoice + ".svg";
+    document.getElementById("playerImg").src = "images/" + playerChoice + ".png";
     document.getElementById("computerImg").src = "images/" + computerChoice + ".svg";
+    // CHANGES
+
+
+
+
+
+
+
 
 }
+
+
 
 
