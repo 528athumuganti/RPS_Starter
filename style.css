@@ -125,7 +125,10 @@ body {
 
 .game-started {
     background-image: url('wormBackground.png');
-    background-image: cover;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
     color: #E9B51C;
     font-family: Georgia, serif;
 }
