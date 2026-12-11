@@ -44,7 +44,7 @@
       <div class="col-12 col-md-5">
         <div class="choice-card">
           <h2 class="h5" id="playerLabel">Player</h2>
-          <img id="playerImg" src="images/mystery.svg" alt="Player choice">
+          <img id="playerImg" src="mystery.png" alt="Player choice">
         </div>
       </div>
       <div class="col-12 col-md-2">
@@ -53,24 +53,36 @@
       <div class="col-12 col-md-5">
         <div class="choice-card">
           <h2 class="h5">Computer</h2>
-          <img id="computerImg" src="images/mystery.svg" alt="Computer choice">
+          <img id="computerImg" src="mystery.png" alt="Computer choice">
         </div>
       </div>
     </section>
 
     <p class="round-result text-center my-4" id="roundResult">Pick Beabadoobee, Clairo, or Pink Panthress to start.</p>
 
+
+
     <section class="row justify-content-center g-2 text-center" id="choiceButtons">
-      <div class="col-12 col-sm-4 col-md-3">
-        <button class="btn btn-choice w-100" id="rockBtn" onclick ="playRound('Beabadoobee')">Beadbadoobee</button>
-      </div>
-      <div class="col-12 col-sm-4 col-md-3">
-        <button class="btn btn-choice w-100" id="paperBtn" onclick ="playRound('Clairo')">Clairo</button>
-      </div>
-      <div class="col-12 col-sm-4 col-md-3">
-        <button class="btn btn-choice w-100" id="scissorsBtn" onclick ="playRound('pinkPanthress')">Pink Panthress</button>
-      </div>
-    </section>
+
+    <div class="col-12 col-sm-4 col-md-3">
+        <button class="btn btn-choice w-100" id="rockBtn" onclick="playRound('bea')">
+            Beabadoobee
+        </button>
+    </div>
+
+    <div class="col-12 col-sm-4 col-md-3">
+        <button class="btn btn-choice w-100" id="paperBtn" onclick="playRound('clairo')">
+            Clairo
+        </button>
+    </div>
+
+    <div class="col-12 col-sm-4 col-md-3">
+        <button class="btn btn-choice w-100" id="scissorsBtn" onclick="playRound('pink')">
+            Pink Pantheress
+        </button>
+    </div>
+
+</section>
 
     <section class="win-banner text-center d-none" id="winBanner">
       <h2 id="winMessage">Series over!</h2>
